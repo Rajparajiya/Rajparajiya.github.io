@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raj Parajiya — Web & AI Developer</title>
+  <meta name="claude:search" content="A minimal, animated personal portfolio for a web and AI developer. Visitors scroll through an about section, AI services for teams, a grid of live client website screenshots, work experience, skills and contact details. Light warm background, large type, crimson accents, GSAP scroll animations and a rotating Three.js network sphere in the hero. A developer portfolio or personal resume website.">
+  <meta name="description" content="Raj Parajiya, web and AI developer in Ahmedabad, India. WordPress, Shopify and AI automation for international clients and agencies.">
+  <meta name="theme-color" content="#F4F2EE">
+  <meta property="og:title" content="Raj Parajiya — Web & AI Developer">
+  <meta property="og:description" content="WordPress, Shopify and AI automation. 6+ years building websites for clients in the US, UK, Australia, UAE and India.">
+  <meta property="og:image" content="assets/work/nshama.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23292C37'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23F4F2EE'%3ER%3C/text%3E%3Ccircle cx='47' cy='45' r='4' fill='%23B11623'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <div class="wrap nav__in">
+      <a href="#top" class="brand"><span class="brand__name">Raj Parajiya</span><span class="mono brand__role">Web &amp; AI Developer</span></a>
+      <nav class="nav__links mono" aria-label="Main">
+        <a href="#about">About</a><a href="#ai">AI</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="nav__cta mono"><span class="dot"></span>Available for projects</a>
+      <button class="nav__menu mono" aria-expanded="false" aria-controls="mnav">Menu</button>
+    </div>
+    <nav class="mnav" id="mnav" aria-label="Mobile">
+      <a href="#about">About</a><a href="#ai">AI</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <div class="hero__top mono"><span>Ahmedabad, India</span><span>IST · UTC+5:30</span></div>
+        <h1 class="hero__name" aria-label="Raj Parajiya">
+          <span class="line"><span class="split">Raj</span></span>
+          <span class="line"><span class="split">Parajiya</span><span class="accent-dot">.</span></span>
+        </h1>
+        <div class="hero__grid">
+          <div>
+            <p class="hero__lead reveal">Web &amp; AI developer. I build fast <em>WordPress</em> and <em>Shopify</em> websites for international clients, and AI automation that takes repetitive work off a team's plate.</p>
+            <div class="hero__links mono reveal">
+              <a href="#work" class="ul">Selected work ↘</a>
+              <a href="#ai" class="ul">AI for teams</a>
+              <a href="https://www.linkedin.com/in/raj-parajiya-3b65a21a3/" target="_blank" rel="noopener" class="ul">LinkedIn</a>
+              <a href="https://github.com/Rajparajiya" target="_blank" rel="noopener" class="ul">GitHub</a>
+            </div>
+          </div>
+          <dl class="meta reveal">
+            <div><dt class="mono">Currently</dt><dd>Frontend Developer at E2M</dd></div>
+            <div><dt class="mono">Focus</dt><dd>WordPress, Shopify, AI automation</dd></div>
+            <div><dt class="mono">Based in</dt><dd>Ahmedabad, Gujarat</dd></div>
+            <div><dt class="mono">Status</dt><dd><span class="dot"></span>Open to projects</dd></div>
+          </dl>
+        </div>
+        <div class="stats">
+          <div class="stat"><b><span class="count" data-to="6">6</span><i>+</i></b><span class="mono">Years of experience</span></div>
+          <div class="stat"><b><span class="count" data-to="14">14</span><i>+</i></b><span class="mono">Live client sites</span></div>
+          <div class="stat"><b><span class="count" data-to="5">5</span></b><span class="mono">Client countries</span></div>
+          <div class="stat"><b><span class="count" data-to="10">10</span><i>+</i></b><span class="mono">Industries served</span></div>
+        </div>
+        <div class="hero__foot mono"><span>WordPress · Shopify · PHP · React · AI automation</span><a href="#about">Scroll ↓</a></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="sec" id="about">
+      <div class="wrap">
+        <div class="label mono"><span>01</span><span>About</span></div>
+        <h2 class="h2 reveal">Developer first,<br><em>automation-minded.</em></h2>
+        <div class="about">
+          <div class="about__text reveal">
+            <p>For six years I've built websites inside digital agencies, for clients in the US, UK, Australia, UAE and India. Real estate, healthcare, manufacturing, finance, SaaS. I turn designs into responsive, accessible, fast pages, and I'm comfortable on the backend with PHP, Laravel, MySQL and REST APIs.</p>
+            <p>Lately most of my energy goes into AI. I build chatbots and automations that connect forms, CRMs and email, and I use tools like Claude Code and Codex every day to ship faster. The goal is simple: less manual work, lower cost, and sites that keep working long after launch.</p>
+          </div>
+          <div class="cards">
+            <article class="card reveal"><span class="mono num">01</span><h3>Pixel-perfect builds</h3><p>Figma and XD designs turned into clean, responsive WordPress and Shopify themes.</p></article>
+            <article class="card reveal"><span class="mono num">02</span><h3>Speed &amp; SEO</h3><p>Core Web Vitals, page speed and technical SEO handled as part of the build, not after it.</p></article>
+            <article class="card reveal"><span class="mono num">03</span><h3>AI &amp; automation</h3><p>Chatbots, n8n workflows and AI built into the site and the team's daily tools.</p></article>
+            <article class="card reveal"><span class="mono num">04</span><h3>Agency-ready delivery</h3><p>Works to agency standards with PMs and QA, through ClickUp, Jira, Asana and Slack.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI -->
+    <section class="sec sec--dark" id="ai">
+      <div class="wrap">
+        <div class="label mono"><span>02</span><span>AI for teams</span></div>
+        <div class="ai__head">
+          <h2 class="h2 reveal">I help teams<br><em>put AI to work.</em></h2>
+          <p class="reveal">Most teams know AI could save them hours. Few have it running inside their real work. I find the repetitive steps, automate them, and show the team how to use AI every day.</p>
+        </div>
+        <div class="ai__grid">
+          <article class="ai-card reveal"><span class="mono num">01</span><h3>AI chatbots</h3><p>A chatbot on your website that answers questions, qualifies leads and books calls, trained on your own content.</p><span class="mono tag">Websites · Lead capture</span></article>
+          <article class="ai-card reveal"><span class="mono num">02</span><h3>Workflow automation</h3><p>Forms to CRM to email follow-up, without copy-paste. Built with n8n and APIs, so the boring steps run themselves.</p><span class="mono tag">n8n · CRMs · Email</span></article>
+          <article class="ai-card reveal"><span class="mono num">03</span><h3>AI-assisted development</h3><p>Claude Code, Codex, Copilot and Cursor for coding, review and debugging. Faster delivery and lower build costs.</p><span class="mono tag">Claude Code · Codex · Cursor</span></article>
+          <article class="ai-card reveal"><span class="mono num">04</span><h3>AI adoption for teams</h3><p>The right tools set up, simple prompt playbooks written, and the team shown how to use them in their everyday work.</p><span class="mono tag">Setup · Playbooks · Training</span></article>
+        </div>
+        <ol class="steps mono">
+          <li class="reveal"><span>01</span>Find the manual work</li>
+          <li class="reveal"><span>02</span>Automate the repeat steps</li>
+          <li class="reveal"><span>03</span>Train the team to use it</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="sec" id="work">
+      <div class="wrap">
+        <div class="label mono"><span>03</span><span>Selected work</span></div>
+        <div class="work__head">
+          <h2 class="h2 reveal">Sites I've <em>built.</em></h2>
+          <p class="reveal">Live websites for clients across five countries. Built inside agency teams, from design handoff to launch.</p>
+        </div>
+        <div class="work">
+          <a class="w" href="https://nshama.ae/" target="_blank" rel="noopener">
+            <div class="w__img"><img src="assets/work/nshama.webp" alt="Nshama website homepage" loading="lazy" width="1200" height="750"></div>
+            <div class="w__meta"><span class="mono num">01</span><div><h3>Nshama</h3><p>Real estate developer · Town Square Dubai</p></div><span class="mono w__loc">UAE ↗</span></div>
+          </a>
+          <a class="w" href="https://bmhealth.com/" target="_blank" rel="noopener">
+            <div class="w__img"><img src="assets/work/bmhealth.webp" alt="BM Health website homepage" loading="lazy" width="1200" height="750"></div>
+            <div class="w__meta"><span class="mono num">02</span><div><h3>BM Health</h3><p>Psychiatry, therapy &amp; TMS practice</p></div><span class="mono w__loc">US ↗</span></div>
+          </a>
+          <a class="w" href="https://www.catalysthealthgroup.net/" target="_blank" rel="noopener">
+            <div class="w__img"><img src="assets/work/catalysthealth.webp" alt="Catalyst Health Group website homepage" loading="lazy" width="1200" height="750"></div>
+            <div class="w__meta"><span class="mono num">03</span><div><h3>Catalyst Health Group</h3><p>Healthcare network</p></div><span class="mono w__loc">US ↗</span></div>
+          </a>
+          <a class="w" href="https://www.catalystphysiciangroup.com/" target="_blank" rel="noopener">
+            <div class="w__img"><img src="assets/work/catalystphysician.webp" alt="Catalyst Physician Group website homepage" loading="lazy" width="1200" height="750"></div>
+            <div class="w__meta"><span class="mono num">04</span><div><h3>Catalyst Physician Group</h3><p>Primary care network · North Texas</p></div><span class="mono w__loc">US ↗</span></div>
+          </a>
+          <a class="w" href="https://www.mybetterrate.com/" target="_blank" rel="noopener">
+            <div class="w__img"><img src="assets/work/betterrate.webp" alt="Better Rate Mortgage website homepage" loading="lazy" width="1200" height="750"></div>
+            <div class="w__meta"><span class="mono num">05</span><div><h3>Better Rate Mortgage</h3><p>Mortgage lender</p></div><span class="mono w__loc">US ↗</span></div>
+          </a>
+          <a class="w" href="https://surveyvista.com/" target="_blank" rel="noopener">
+            <div class="w__img"><img src="assets/work/surveyvista.webp" alt="SurveyVista website homepage" loading="lazy" width="1200" height="750"></div>
+            <div class="w__meta"><span class="mono num">06</span><div><h3>SurveyVista</h3><p>SaaS product website</p></div><span class="mono w__loc">Global ↗</span></div>
+          </a>
+          <a class="w" href="https://www.nsvtech.com/" target="_blank" rel="noopener">
+            <div class="w__img"><img src="assets/work/nsvtech.webp" alt="NSV Tech website homepage" loading="lazy" width="1200" height="750"></div>
+            <div class="w__meta"><span class="mono num">07</span><div><h3>NSV Tech</h3><p>AI-driven medical screening</p></div><span class="mono w__loc">Health-tech ↗</span></div>
+          </a>
+          <a class="w" href="https://runwelindustries.com/" target="_blank" rel="noopener">
+            <div class="w__img"><img src="assets/work/runwel.webp" alt="Runwel Industries website homepage" loading="lazy" width="1200" height="750"></div>
+            <div class="w__meta"><span class="mono num">08</span><div><h3>Runwel Industries</h3><p>Brass components manufacturer</p></div><span class="mono w__loc">India ↗</span></div>
+          </a>
+          <a class="w" href="https://jaysardarengineering.com/" target="_blank" rel="noopener">
+            <div class="w__img"><img src="assets/work/jaysardar.webp" alt="Jay Sardar Engineering website homepage" loading="lazy" width="1200" height="750"></div>
+            <div class="w__meta"><span class="mono num">09</span><div><h3>Jay Sardar Engineering</h3><p>Drilling services</p></div><span class="mono w__loc">India ↗</span></div>
+          </a>
+        </div>
+
+        <div class="more">
+          <p class="mono more__title">More live sites</p>
+          <ul class="rows">
+            <li><a href="https://happenventures.com/" target="_blank" rel="noopener"><span class="mono">10</span><b>Happen Ventures</b><span>B2B waste management</span><span class="mono">North America ↗</span></a></li>
+            <li><a href="https://bizvisor.ae/" target="_blank" rel="noopener"><span class="mono">11</span><b>Bizvisor</b><span>Business setup consultancy</span><span class="mono">UAE ↗</span></a></li>
+            <li><a href="https://lysi.co/" target="_blank" rel="noopener"><span class="mono">12</span><b>Lysi</b><span>IT integration company</span><span class="mono">US ↗</span></a></li>
+            <li><a href="https://roboticsbydrkhatri.com/" target="_blank" rel="noopener"><span class="mono">13</span><b>Robotics by Dr. Khatri</b><span>Orthopaedic practice</span><span class="mono">India ↗</span></a></li>
+            <li><a href="https://www.keyescapes.co/" target="_blank" rel="noopener"><span class="mono">14</span><b>Key Escapes</b><span>Property investment</span><span class="mono">US ↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="sec sec--alt" id="experience">
+      <div class="wrap">
+        <div class="label mono"><span>04</span><span>Experience</span></div>
+        <h2 class="h2 reveal">Where I've <em>worked.</em></h2>
+        <div class="xp">
+          <article class="job reveal">
+            <span class="mono job__date">Jul 2025 — Present</span>
+            <div>
+              <h3>E2M</h3><p class="job__role">Frontend Developer — WordPress · Ahmedabad</p>
+              <ul>
+                <li>Build and maintain WordPress websites for international clients as part of the development team.</li>
+                <li>Bring AI and automation into client projects and team workflows with Claude and Claude Code.</li>
+                <li>Use AI to speed up development, testing and repetitive tasks, so projects ship with fewer manual steps.</li>
+                <li>Convert designs into responsive, accessible themes and custom ACF and Elementor blocks.</li>
+              </ul>
+              <p class="mono job__stack">WordPress · ACF · Elementor · Gutenberg · Claude Code · Page speed</p>
+            </div>
+          </article>
+          <article class="job reveal">
+            <span class="mono job__date">Feb 2022 — Jul 2025</span>
+            <div>
+              <h3>Digitalrooar</h3><p class="job__role">Web Developer · Ahmedabad</p>
+              <ul>
+                <li>Built WordPress websites and WooCommerce and Shopify stores for clients abroad.</li>
+                <li>Worked across PHP, Laravel, React and REST API integrations.</li>
+                <li>Improved page speed and handled updates, fixes and launches.</li>
+              </ul>
+              <p class="mono job__stack">WordPress · WooCommerce · Shopify · PHP · Laravel · React</p>
+            </div>
+          </article>
+          <article class="job reveal">
+            <span class="mono job__date">Jun 2020 — Jul 2021</span>
+            <div>
+              <h3>Memento Technologies</h3><p class="job__role">Web Developer · Junagadh</p>
+              <ul>
+                <li>Built and updated websites with HTML, CSS, JavaScript and WordPress.</li>
+              </ul>
+              <p class="mono job__stack">HTML · CSS · JavaScript · jQuery · WordPress</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="sec" id="skills">
+      <div class="wrap">
+        <div class="label mono"><span>05</span><span>Skills</span></div>
+        <h2 class="h2 reveal">The <em>toolkit.</em></h2>
+        <div class="skills">
+          <div class="sk reveal"><span class="mono num">01</span><h3>AI &amp; automation</h3><p>AI chatbots / Workflow automation / n8n / Claude / Claude Code / OpenAI Codex / ChatGPT / GitHub Copilot / Cursor</p></div>
+          <div class="sk reveal"><span class="mono num">02</span><h3>WordPress</h3><p>Custom themes / Gutenberg blocks / ACF / WooCommerce / Elementor / Divi / Beaver Builder / WPBakery</p></div>
+          <div class="sk reveal"><span class="mono num">03</span><h3>eCommerce</h3><p>Shopify / Liquid themes / WooCommerce</p></div>
+          <div class="sk reveal"><span class="mono num">04</span><h3>Frontend</h3><p>HTML5 / CSS3 / JavaScript / jQuery / Bootstrap / Ajax / React / Astro / GSAP / Framer Motion</p></div>
+          <div class="sk reveal"><span class="mono num">05</span><h3>Backend &amp; APIs</h3><p>PHP / Laravel / MySQL / REST APIs / cURL / Third-party integrations</p></div>
+          <div class="sk reveal"><span class="mono num">06</span><h3>UI/UX, speed &amp; SEO</h3><p>Figma &amp; XD to code / Mobile-first / Accessibility / Core Web Vitals / Technical SEO</p></div>
+          <div class="sk reveal"><span class="mono num">07</span><h3>Tools &amp; workflow</h3><p>Git / GitHub / VS Code / CLI / Agile / ClickUp / Jira / Asana / Slack</p></div>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true"><div class="marquee__track">
+        <span>WordPress</span><span>Shopify</span><span>Claude Code</span><span>n8n</span><span>WooCommerce</span><span>Laravel</span><span>React</span><span>GSAP</span><span>Elementor</span><span>Codex</span><span>Astro</span><span>REST APIs</span>
+      </div></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="sec contact" id="contact">
+      <div class="wrap">
+        <div class="label mono"><span>06</span><span>Contact</span></div>
+        <p class="mono kicker reveal"><span class="dot"></span>Open to projects, freelance and full-time roles</p>
+        <h2 class="h1 reveal">Let's build something<br><em>that works.</em></h2>
+        <p class="contact__lead reveal">A website, an automation, or AI your team will actually use. Send a note with what you're building and when you need it.</p>
+        <a class="big-mail reveal" href="mailto:rajparajiya12@gmail.com">rajparajiya12@gmail.com <span>↗</span></a>
+        <div class="contact__list">
+          <a href="tel:+918401791437" class="reveal"><span class="mono">Phone</span>+91 84017 91437</a>
+          <a href="https://www.linkedin.com/in/raj-parajiya-3b65a21a3/" target="_blank" rel="noopener" class="reveal"><span class="mono">LinkedIn</span>raj-parajiya</a>
+          <a href="https://github.com/Rajparajiya" target="_blank" rel="noopener" class="reveal"><span class="mono">GitHub</span>Rajparajiya</a>
+          <span class="reveal"><span class="mono">Based in</span>Ahmedabad, India</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in mono">
+      <span>© <span id="yr">2026</span> Raj Parajiya</span>
+      <span>Built with GSAP &amp; Three.js</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/vendor/gsap.min.js" defer></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script type="module">
+    import { initHero3D } from './assets/js/hero3d.js';
+    const c = document.querySelector('.hero__canvas');
+    try { initHero3D(c, { ink: '#292C37', accent: '#B11623' }); } catch (e) { c.remove(); }
+  </script>
+</body>
+</html>
