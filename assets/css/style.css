@@ -63,6 +63,12 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent
 .sec__intro{font-size:clamp(18px,1.6vw,21px);margin-top:24px;max-width:56ch}
 .sec--ink .sec__intro{color:var(--dark-body)}
 
+/* proof */
+.proof{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px 48px;align-items:center;padding:32px 0 48px}
+.proof__num{font-family:var(--head);font-weight:600;font-size:clamp(44px,6vw,80px);line-height:1;letter-spacing:-.03em;color:#fff;white-space:nowrap}
+.proof__num span{color:#F0606B}
+.proof p:last-child{max-width:52ch;color:var(--dark-body);font-size:19px}
+@media (max-width:760px){.proof{grid-template-columns:minmax(0,1fr)}}
 /* editorial rows */
 .list{border-top:1px solid var(--line)}
 .list--dark{border-color:rgba(255,255,255,.14)}
