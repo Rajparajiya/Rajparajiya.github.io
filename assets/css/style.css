@@ -95,7 +95,7 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--accent
 .w h3{font-size:23px;margin-top:20px;letter-spacing:-.015em}
 .w p{font-size:16px;color:var(--soft);margin-top:2px}
 .w:hover h3{color:var(--accent)}
-.more{margin-top:64px;font-size:18px;max-width:70ch}
+.more{margin-top:64px;font-size:18px}
 .more a{color:var(--ink);text-underline-offset:4px;text-decoration-color:var(--line);text-decoration-thickness:2px}
 .more a:hover{color:var(--accent);text-decoration-color:var(--accent)}
 
